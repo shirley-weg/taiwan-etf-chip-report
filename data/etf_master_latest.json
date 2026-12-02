@@ -8,8 +8,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -17,8 +17,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00401A",
@@ -29,8 +29,8 @@
     "issuer": "摩根投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -38,8 +38,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOILU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00402A",
@@ -50,8 +50,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -59,8 +59,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00403A",
@@ -71,8 +71,8 @@
     "issuer": "統一投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -80,8 +80,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00404A",
@@ -92,8 +92,8 @@
     "issuer": "聯博投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -101,8 +101,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00405A",
@@ -113,8 +113,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -122,8 +122,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00406A",
@@ -134,8 +134,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -143,8 +143,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00407A",
@@ -155,8 +155,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -164,8 +164,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00408A",
@@ -176,8 +176,8 @@
     "issuer": "第一金投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -185,8 +185,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00409A",
@@ -197,8 +197,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -206,8 +206,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00410A",
@@ -218,8 +218,8 @@
     "issuer": "永豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -227,8 +227,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00412A",
@@ -239,8 +239,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -248,8 +248,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00413A",
@@ -260,8 +260,8 @@
     "issuer": "玉山投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -269,8 +269,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00415A",
@@ -281,8 +281,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -290,8 +290,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00416A",
@@ -302,8 +302,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -311,8 +311,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00418A",
@@ -323,8 +323,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -332,8 +332,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00419A",
@@ -344,8 +344,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -353,8 +353,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00420A",
@@ -365,8 +365,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -374,8 +374,50 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
+  },
+  {
+    "etf_code": "00421A",
+    "etf_name": "主動摩根日本鑫收",
+    "isin": "TW00000421A9",
+    "listing_date": "2026.12.09",
+    "benchmark": "",
+    "issuer": "摩根投信",
+    "market": "TWSE",
+    "security_type": "ETF",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
+    "category": "",
+    "aum_yi": 0.0,
+    "close": 0.0,
+    "avg_daily_trading_value_ytd_million": 0.0,
+    "avg_daily_trading_volume_ytd_shares": 0,
+    "beneficiaries": 0,
+    "top10_weight_pct": 0.0,
+    "cfi_code": "",
+    "remark": ""
+  },
+  {
+    "etf_code": "00422A",
+    "etf_name": "主動摩根歐洲鑫收",
+    "isin": "TW00000422A7",
+    "listing_date": "2026.12.09",
+    "benchmark": "",
+    "issuer": "摩根投信",
+    "market": "TWSE",
+    "security_type": "ETF",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
+    "category": "",
+    "aum_yi": 0.0,
+    "close": 0.0,
+    "avg_daily_trading_value_ytd_million": 0.0,
+    "avg_daily_trading_volume_ytd_shares": 0,
+    "beneficiaries": 0,
+    "top10_weight_pct": 0.0,
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0050",
@@ -386,8 +428,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -395,8 +437,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0051",
@@ -407,8 +449,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -416,8 +458,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0052",
@@ -428,8 +470,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -437,8 +479,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0053",
@@ -449,8 +491,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -458,8 +500,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0055",
@@ -470,8 +512,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -479,8 +521,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0056",
@@ -491,8 +533,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -500,8 +542,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0057",
@@ -512,8 +554,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -521,8 +563,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "0061",
@@ -533,8 +575,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -542,8 +584,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "006203",
@@ -554,8 +596,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -563,8 +605,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "006204",
@@ -575,8 +617,8 @@
     "issuer": "永豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -584,8 +626,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "006205",
@@ -596,8 +638,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -605,8 +647,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "006206",
@@ -617,8 +659,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -626,8 +668,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "006207",
@@ -638,8 +680,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -647,8 +689,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "006208",
@@ -659,8 +701,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -668,8 +710,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00625K",
@@ -680,8 +722,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -689,8 +731,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00631L",
@@ -701,8 +743,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -710,8 +752,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00632R",
@@ -722,8 +764,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -731,8 +773,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00633L",
@@ -743,8 +785,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -752,8 +794,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00634R",
@@ -764,8 +806,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -773,8 +815,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00635U",
@@ -785,8 +827,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -794,8 +836,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00636",
@@ -806,8 +848,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -815,8 +857,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00636K",
@@ -827,8 +869,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -836,8 +878,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00637L",
@@ -848,8 +890,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -857,8 +899,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00638R",
@@ -869,8 +911,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -878,8 +920,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00639",
@@ -890,8 +932,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -899,8 +941,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00640L",
@@ -911,8 +953,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -920,8 +962,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00641R",
@@ -932,8 +974,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -941,8 +983,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00642U",
@@ -953,8 +995,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -962,8 +1004,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00643",
@@ -974,8 +1016,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -983,8 +1025,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00643K",
@@ -995,8 +1037,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1004,8 +1046,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00645",
@@ -1016,8 +1058,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1025,8 +1067,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00646",
@@ -1037,8 +1079,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1046,8 +1088,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00647L",
@@ -1058,8 +1100,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1067,8 +1109,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00648R",
@@ -1079,8 +1121,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1088,8 +1130,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00650L",
@@ -1100,8 +1142,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1109,8 +1151,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00651R",
@@ -1121,8 +1163,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1130,8 +1172,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00652",
@@ -1142,8 +1184,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1151,8 +1193,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00653L",
@@ -1163,8 +1205,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1172,8 +1214,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00654R",
@@ -1184,8 +1226,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1193,8 +1235,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00655L",
@@ -1205,8 +1247,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1214,8 +1256,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00656R",
@@ -1226,8 +1268,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1235,8 +1277,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00657",
@@ -1247,8 +1289,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1256,8 +1298,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00657K",
@@ -1268,8 +1310,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1277,8 +1319,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00660",
@@ -1289,8 +1331,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1298,8 +1340,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00661",
@@ -1310,8 +1352,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1319,8 +1361,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00662",
@@ -1331,8 +1373,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1340,8 +1382,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00663L",
@@ -1352,8 +1394,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1361,8 +1403,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00664R",
@@ -1373,8 +1415,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1382,8 +1424,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00665L",
@@ -1394,8 +1436,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1403,8 +1445,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00666R",
@@ -1415,8 +1457,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1424,8 +1466,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00668",
@@ -1436,8 +1478,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1445,8 +1487,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00668K",
@@ -1457,8 +1499,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1466,8 +1508,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00669R",
@@ -1478,8 +1520,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1487,8 +1529,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00670L",
@@ -1499,8 +1541,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1508,8 +1550,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00671R",
@@ -1520,8 +1562,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1529,8 +1571,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00673R",
@@ -1541,8 +1583,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1550,8 +1592,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00674R",
@@ -1562,8 +1604,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1571,8 +1613,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00675L",
@@ -1583,8 +1625,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1592,8 +1634,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00676R",
@@ -1604,8 +1646,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1613,8 +1655,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00678",
@@ -1625,8 +1667,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1634,8 +1676,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00680L",
@@ -1646,8 +1688,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1655,8 +1697,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00681R",
@@ -1667,8 +1709,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1676,8 +1718,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00682U",
@@ -1688,8 +1730,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1697,8 +1739,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGMU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00683L",
@@ -1709,8 +1751,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1718,8 +1760,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGMU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00684R",
@@ -1730,8 +1772,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1739,8 +1781,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGMU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00685L",
@@ -1751,8 +1793,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1760,8 +1802,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00686R",
@@ -1772,8 +1814,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1781,8 +1823,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00688L",
@@ -1793,8 +1835,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1802,8 +1844,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00689R",
@@ -1814,8 +1856,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1823,8 +1865,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00690",
@@ -1835,8 +1877,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1844,8 +1886,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00692",
@@ -1856,8 +1898,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1865,8 +1907,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00693U",
@@ -1877,8 +1919,8 @@
     "issuer": "街口投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1886,8 +1928,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGCU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00700",
@@ -1898,8 +1940,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1907,8 +1949,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00701",
@@ -1919,8 +1961,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1928,8 +1970,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00702",
@@ -1940,8 +1982,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1949,8 +1991,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00703",
@@ -1961,8 +2003,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1970,8 +2012,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00706L",
@@ -1982,8 +2024,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -1991,8 +2033,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00707R",
@@ -2003,8 +2045,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2012,8 +2054,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00708L",
@@ -2024,8 +2066,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2033,8 +2075,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00709",
@@ -2045,8 +2087,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2054,8 +2096,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00710B",
@@ -2066,8 +2108,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2075,8 +2117,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00711B",
@@ -2087,8 +2129,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2096,8 +2138,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00712",
@@ -2108,8 +2150,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2117,8 +2159,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00713",
@@ -2129,8 +2171,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2138,8 +2180,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00714",
@@ -2150,8 +2192,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2159,8 +2201,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIRU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00715L",
@@ -2171,8 +2213,8 @@
     "issuer": "街口投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2180,8 +2222,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00717",
@@ -2192,8 +2234,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2201,8 +2243,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00728",
@@ -2213,8 +2255,8 @@
     "issuer": "第一金投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2222,8 +2264,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00730",
@@ -2234,8 +2276,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2243,8 +2285,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00731",
@@ -2255,8 +2297,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2264,8 +2306,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00733",
@@ -2276,8 +2318,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2285,8 +2327,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00735",
@@ -2297,8 +2339,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2306,8 +2348,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00736",
@@ -2318,8 +2360,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2327,8 +2369,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00737",
@@ -2339,8 +2381,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2348,8 +2390,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00738U",
@@ -2360,8 +2402,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2369,8 +2411,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGCU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00739",
@@ -2381,8 +2423,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2390,8 +2432,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00752",
@@ -2402,8 +2444,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2411,8 +2453,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00753L",
@@ -2423,8 +2465,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2432,8 +2474,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00757",
@@ -2444,8 +2486,8 @@
     "issuer": "統一投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2453,8 +2495,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00762",
@@ -2465,8 +2507,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2474,8 +2516,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00763U",
@@ -2486,8 +2528,8 @@
     "issuer": "街口投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2495,8 +2537,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGDU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00770",
@@ -2507,8 +2549,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2516,8 +2558,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00771",
@@ -2528,8 +2570,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2537,8 +2579,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00775B",
@@ -2549,8 +2591,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2558,8 +2600,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00783",
@@ -2570,8 +2612,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2579,8 +2621,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00830",
@@ -2591,8 +2633,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2600,8 +2642,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00850",
@@ -2612,8 +2654,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2621,8 +2663,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00851",
@@ -2633,8 +2675,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2642,8 +2684,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00852L",
@@ -2654,8 +2696,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2663,8 +2705,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJLU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00861",
@@ -2675,8 +2717,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2684,8 +2726,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00865B",
@@ -2696,8 +2738,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2705,8 +2747,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00875",
@@ -2717,8 +2759,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2726,8 +2768,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00876",
@@ -2738,8 +2780,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2747,8 +2789,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00878",
@@ -2759,8 +2801,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2768,8 +2810,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00881",
@@ -2780,8 +2822,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2789,8 +2831,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00882",
@@ -2801,8 +2843,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2810,8 +2852,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00885",
@@ -2822,8 +2864,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2831,8 +2873,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00891",
@@ -2843,8 +2885,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2852,8 +2894,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00892",
@@ -2864,8 +2906,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2873,8 +2915,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00893",
@@ -2885,8 +2927,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2894,8 +2936,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00894",
@@ -2906,8 +2948,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2915,8 +2957,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00895",
@@ -2927,8 +2969,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2936,8 +2978,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00896",
@@ -2948,8 +2990,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2957,8 +2999,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00897",
@@ -2969,8 +3011,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2978,8 +3020,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00898",
@@ -2990,8 +3032,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -2999,8 +3041,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00899",
@@ -3011,8 +3053,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3020,8 +3062,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00900",
@@ -3032,8 +3074,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3041,8 +3083,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00901",
@@ -3053,8 +3095,8 @@
     "issuer": "永豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3062,8 +3104,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00902",
@@ -3074,8 +3116,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3083,8 +3125,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00903",
@@ -3095,8 +3137,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3104,8 +3146,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00904",
@@ -3116,8 +3158,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3125,8 +3167,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00905",
@@ -3137,8 +3179,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3146,8 +3188,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00907",
@@ -3158,8 +3200,8 @@
     "issuer": "永豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3167,8 +3209,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00908",
@@ -3179,8 +3221,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3188,8 +3230,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00909",
@@ -3200,8 +3242,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3209,8 +3251,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00910",
@@ -3221,8 +3263,8 @@
     "issuer": "第一金投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3230,8 +3272,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00911",
@@ -3242,8 +3284,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3251,8 +3293,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00912",
@@ -3263,8 +3305,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3272,8 +3314,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00913",
@@ -3284,8 +3326,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3293,8 +3335,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00915",
@@ -3305,8 +3347,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3314,8 +3356,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00916",
@@ -3326,8 +3368,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3335,8 +3377,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00917",
@@ -3347,8 +3389,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3356,8 +3398,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00918",
@@ -3368,8 +3410,8 @@
     "issuer": "大華銀投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3377,8 +3419,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00919",
@@ -3389,8 +3431,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3398,8 +3440,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00920",
@@ -3410,8 +3452,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3419,8 +3461,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00921",
@@ -3431,8 +3473,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3440,8 +3482,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00922",
@@ -3452,8 +3494,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3461,8 +3503,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00923",
@@ -3473,8 +3515,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3482,8 +3524,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00924",
@@ -3494,8 +3536,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3503,8 +3545,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00926",
@@ -3515,8 +3557,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3524,8 +3566,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00927",
@@ -3536,8 +3578,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3545,8 +3587,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00929",
@@ -3557,8 +3599,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3566,8 +3608,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00930",
@@ -3578,8 +3620,8 @@
     "issuer": "永豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3587,8 +3629,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00932",
@@ -3599,8 +3641,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3608,8 +3650,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00934",
@@ -3620,8 +3662,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3629,8 +3671,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00935",
@@ -3641,8 +3683,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3650,8 +3692,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00936",
@@ -3662,8 +3704,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3671,8 +3713,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00938",
@@ -3683,8 +3725,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3692,8 +3734,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00939",
@@ -3704,8 +3746,8 @@
     "issuer": "統一投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3713,8 +3755,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00940",
@@ -3725,8 +3767,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3734,8 +3776,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00941",
@@ -3746,8 +3788,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3755,8 +3797,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00943",
@@ -3767,8 +3809,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3776,8 +3818,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00944",
@@ -3788,8 +3830,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3797,8 +3839,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00945B",
@@ -3809,8 +3851,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3818,8 +3860,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00946",
@@ -3830,8 +3872,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3839,8 +3881,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00947",
@@ -3851,8 +3893,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3860,8 +3902,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00949",
@@ -3872,8 +3914,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3881,8 +3923,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00951",
@@ -3893,8 +3935,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3902,8 +3944,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00952",
@@ -3914,8 +3956,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3923,8 +3965,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00953B",
@@ -3935,8 +3977,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3944,8 +3986,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00954",
@@ -3956,8 +3998,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3965,8 +4007,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00956",
@@ -3977,8 +4019,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -3986,8 +4028,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00960",
@@ -3998,8 +4040,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4007,8 +4049,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00961",
@@ -4019,8 +4061,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4028,8 +4070,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00962",
@@ -4040,8 +4082,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4049,8 +4091,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00963",
@@ -4061,8 +4103,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4070,8 +4112,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00964",
@@ -4082,8 +4124,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4091,8 +4133,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00965",
@@ -4103,8 +4145,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4112,8 +4154,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00971",
@@ -4124,8 +4166,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4133,8 +4175,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00972",
@@ -4145,8 +4187,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4154,8 +4196,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009800",
@@ -4166,8 +4208,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4175,8 +4217,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009801",
@@ -4187,8 +4229,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4196,8 +4238,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009802",
@@ -4208,8 +4250,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4217,8 +4259,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009803",
@@ -4229,8 +4271,8 @@
     "issuer": "玉山投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4238,8 +4280,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009804",
@@ -4250,8 +4292,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4259,8 +4301,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009805",
@@ -4271,8 +4313,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4280,8 +4322,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009808",
@@ -4292,8 +4334,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4301,8 +4343,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009809",
@@ -4313,8 +4355,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4322,8 +4364,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00980A",
@@ -4334,8 +4376,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4343,8 +4385,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009810",
@@ -4355,8 +4397,8 @@
     "issuer": "玉山投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4364,8 +4406,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009811",
@@ -4376,8 +4418,8 @@
     "issuer": "統一投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4385,8 +4427,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009812",
@@ -4397,8 +4439,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4406,8 +4448,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009813",
@@ -4418,8 +4460,8 @@
     "issuer": "貝萊德投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4427,8 +4469,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009816",
@@ -4439,8 +4481,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4448,8 +4490,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009817",
@@ -4460,8 +4502,8 @@
     "issuer": "國泰投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4469,8 +4511,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009818",
@@ -4481,8 +4523,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4490,8 +4532,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009819",
@@ -4502,8 +4544,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4511,8 +4553,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00981A",
@@ -4523,8 +4565,8 @@
     "issuer": "統一投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4532,8 +4574,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00981T",
@@ -4544,8 +4586,8 @@
     "issuer": "凱基投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4553,8 +4595,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJLU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009820",
@@ -4565,8 +4607,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4574,8 +4616,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009821",
@@ -4586,8 +4628,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4595,8 +4637,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009824",
@@ -4607,8 +4649,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4616,8 +4658,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009826",
@@ -4628,8 +4670,8 @@
     "issuer": "貝萊德投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4637,8 +4679,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009827",
@@ -4649,8 +4691,8 @@
     "issuer": "玉山投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4658,8 +4700,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009828",
@@ -4670,8 +4712,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4679,8 +4721,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009829",
@@ -4691,8 +4733,8 @@
     "issuer": "大華銀投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4700,8 +4742,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00982A",
@@ -4712,8 +4754,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4721,8 +4763,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00982D",
@@ -4733,8 +4775,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4742,8 +4784,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00982T",
@@ -4754,8 +4796,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4763,8 +4805,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJLU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009831",
@@ -4775,8 +4817,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4784,8 +4826,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009832",
@@ -4796,8 +4838,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4805,8 +4847,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009833",
@@ -4817,8 +4859,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4826,8 +4868,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009834",
@@ -4838,8 +4880,8 @@
     "issuer": "貝萊德投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4847,8 +4889,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "009835",
@@ -4859,8 +4901,8 @@
     "issuer": "貝萊德投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4868,8 +4910,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00983A",
@@ -4880,8 +4922,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4889,8 +4931,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00983D",
@@ -4901,8 +4943,8 @@
     "issuer": "富邦投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4910,8 +4952,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00984A",
@@ -4922,8 +4964,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4931,8 +4973,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00984D",
@@ -4943,8 +4985,8 @@
     "issuer": "聯博投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4952,8 +4994,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00985A",
@@ -4964,8 +5006,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4973,8 +5015,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00985B",
@@ -4985,8 +5027,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -4994,8 +5036,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00986A",
@@ -5006,8 +5048,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5015,8 +5057,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00987A",
@@ -5027,8 +5069,8 @@
     "issuer": "台新投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5036,8 +5078,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00988A",
@@ -5048,8 +5090,8 @@
     "issuer": "統一投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5057,8 +5099,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00989A",
@@ -5069,8 +5111,8 @@
     "issuer": "摩根投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5078,8 +5120,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOJEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00990A",
@@ -5090,8 +5132,8 @@
     "issuer": "元大投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5099,8 +5141,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00991A",
@@ -5111,8 +5153,8 @@
     "issuer": "復華投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5120,8 +5162,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00991B",
@@ -5132,8 +5174,8 @@
     "issuer": "貝萊德投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5141,8 +5183,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIBU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00992A",
@@ -5153,8 +5195,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5162,8 +5204,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00993A",
@@ -5174,8 +5216,8 @@
     "issuer": "",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5183,8 +5225,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00994A",
@@ -5195,8 +5237,8 @@
     "issuer": "第一金投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5204,8 +5246,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOGEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00995A",
@@ -5216,8 +5258,8 @@
     "issuer": "中國信託投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5225,8 +5267,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00996A",
@@ -5237,8 +5279,8 @@
     "issuer": "兆豐投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5246,8 +5288,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00997A",
@@ -5258,8 +5300,8 @@
     "issuer": "群益投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5267,8 +5309,8 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   },
   {
     "etf_code": "00999A",
@@ -5279,8 +5321,8 @@
     "issuer": "野村投信",
     "market": "TWSE",
     "security_type": "ETF",
-    "source": "TWSE ISIN class_main",
-    "source_url": "https://isin.twse.com.tw/isin/class_main.jsp",
+    "source": "TWSE ISIN C_public",
+    "source_url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
     "category": "",
     "aum_yi": 0.0,
     "close": 0.0,
@@ -5288,7 +5330,7 @@
     "avg_daily_trading_volume_ytd_shares": 0,
     "beneficiaries": 0,
     "top10_weight_pct": 0.0,
-    "cfi_code": "CEOIEU",
-    "remark": "nan"
+    "cfi_code": "",
+    "remark": ""
   }
 ]
