@@ -186,6 +186,42 @@
     "error": "No PCF URL discovered. Add data/pcf_source_registry.json entry."
   },
   {
+    "etf_code": "00421A",
+    "etf_name": "主動摩根日本鑫收",
+    "issuer": "摩根投信",
+    "status": "no_pcf_url",
+    "pcf_url": "",
+    "holdings_count": 0,
+    "error": "No PCF URL discovered. Add data/pcf_source_registry.json entry."
+  },
+  {
+    "etf_code": "00422A",
+    "etf_name": "主動摩根歐洲鑫收",
+    "issuer": "摩根投信",
+    "status": "no_pcf_url",
+    "pcf_url": "",
+    "holdings_count": 0,
+    "error": "No PCF URL discovered. Add data/pcf_source_registry.json entry."
+  },
+  {
+    "etf_code": "00423A",
+    "etf_name": "主動聯博全球高息",
+    "issuer": "聯博投信",
+    "status": "no_pcf_url",
+    "pcf_url": "",
+    "holdings_count": 0,
+    "error": "No PCF URL discovered. Add data/pcf_source_registry.json entry."
+  },
+  {
+    "etf_code": "00425A",
+    "etf_name": "主動聯博未來龍頭",
+    "issuer": "聯博投信",
+    "status": "no_pcf_url",
+    "pcf_url": "",
+    "holdings_count": 0,
+    "error": "No PCF URL discovered. Add data/pcf_source_registry.json entry."
+  },
+  {
     "etf_code": "0050",
     "etf_name": "元大台灣50",
     "issuer": "元大投信",
@@ -1680,10 +1716,18 @@
     "etf_code": "00851",
     "etf_name": "台新全球AI",
     "issuer": "台新投信",
-    "status": "pcf_code_mismatch",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00851\", \"target_etf_name\": \"台新全球AI\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "00851",
+      "target_etf_name": "台新全球AI",
+      "matched_context": "(00851) 台新全球AI",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00852L",
@@ -2299,7 +2343,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00939",
       "target_etf_name": "統一台灣高息動能",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/04 00939 統一台灣高息動能 21.38 -0.35 -1.61%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/07 00939 統一台灣高息動能 20.81 -0.57 -2.67%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -2361,27 +2405,19 @@
     "etf_code": "00946",
     "etf_name": "群益科技高息成長",
     "issuer": "群益投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00946\", \"target_etf_name\": \"群益科技高息成長\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
+    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
   },
   {
     "etf_code": "00947",
     "etf_name": "台新臺灣IC設計",
     "issuer": "台新投信",
-    "status": "parsed_zero_holdings",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00947",
-      "target_etf_name": "台新臺灣IC設計",
-      "matched_context": "(00947) 台新臺灣IC設計",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00947\", \"target_etf_name\": \"台新臺灣IC設計\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
   },
   {
     "etf_code": "00949",
@@ -2396,10 +2432,18 @@
     "etf_code": "00951",
     "etf_name": "台新日本半導體",
     "issuer": "台新投信",
-    "status": "pcf_code_mismatch",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00951\", \"target_etf_name\": \"台新日本半導體\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "00951",
+      "target_etf_name": "台新日本半導體",
+      "matched_context": "(00951) 台新日本半導體",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00952",
@@ -2467,18 +2511,10 @@
     "etf_code": "00962",
     "etf_name": "台新AI優息動能",
     "issuer": "台新投信",
-    "status": "parsed_zero_holdings",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00962",
-      "target_etf_name": "台新AI優息動能",
-      "matched_context": "(00962) 台新AI優息動能",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00962\", \"target_etf_name\": \"台新AI優息動能\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
   },
   {
     "etf_code": "00963",
@@ -2746,7 +2782,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00981A",
       "target_etf_name": "主動統一台股增長",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/04 00981A 主動統一台股增長 23.24 -0.91 -3.77% 12/04 00403A 主動統一升級50 8.47 -0.27 -3.09%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/07 00981A 主動統一台股增長 21.54 -1.70 -7.31% 12/07 00403A 主動統一升級50 7.94 -0.53 -6.26%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -2835,10 +2871,10 @@
     "etf_code": "00982A",
     "etf_name": "主動群益台灣強棒",
     "issuer": "群益投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00982A\", \"target_etf_name\": \"主動群益台灣強棒\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
+    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
   },
   {
     "etf_code": "00982D",
@@ -2865,6 +2901,15 @@
     "pcf_url": "https://www.megafunds.com.tw/MEGA/etf/trade_pcf.aspx",
     "holdings_count": 0,
     "error": "403 Client Error: Forbidden for url: https://www.megafunds.com.tw/MEGA/etf/trade_pcf.aspx"
+  },
+  {
+    "etf_code": "009830",
+    "etf_name": "中信金屬及礦業",
+    "issuer": "中國信託投信",
+    "status": "no_pcf_url",
+    "pcf_url": "",
+    "holdings_count": 0,
+    "error": "No PCF URL discovered. Add data/pcf_source_registry.json entry."
   },
   {
     "etf_code": "009831",
@@ -3019,7 +3064,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00988A",
       "target_etf_name": "主動統一全球創新",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/03 00988A 主動統一全球創新 13.58 0.60 4.62% 12/03 00411A 主動統一前沿科技 9.42 0.42 4.67% 12/03 00987D 主動統一美債量化 9.9589 -0.0124 -0.12%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/07 00988A 主動統一全球創新 12.67 -0.62 -4.67% 12/07 00411A 主動統一前沿科技 8.85 -0.39 -4.22% 12/07 00987D 主動統一美債量化 10.0234 -0.0074 -0.07%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
