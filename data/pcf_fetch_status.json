@@ -136,10 +136,18 @@
     "etf_code": "00415A",
     "etf_name": "主動群益核心50",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "00415A",
+      "target_etf_name": "主動群益核心50",
+      "matched_context": "ETF交易資訊 申購買回清單 申購買回清單 -- 請選擇 -- 00415A 主動群益核心50",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00416A",
@@ -285,18 +293,10 @@
     "etf_code": "0055",
     "etf_name": "元大MSCI金融",
     "issuer": "元大投信",
-    "status": "ok",
+    "status": "error",
     "pcf_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
-    "holdings_count": 5,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "0055",
-      "target_etf_name": "元大MSCI金融",
-      "matched_context": "(0055)元大台灣ETF傘型證券投資信託基金之金融證券投資信託基金 - 元大申購買回清單 | 元大投信 YuantaETFs",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": ""
+    "holdings_count": 0,
+    "error": "502 Server Error: Bad Gateway for url: https://www.yuantaetfs.com/tradeInfo/pcf/0055"
   },
   {
     "etf_code": "0056",
@@ -670,10 +670,10 @@
     "etf_code": "00643K",
     "etf_name": "群益深証中小+R",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00643K\", \"target_etf_name\": \"群益深証中小+R\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
   },
   {
     "etf_code": "00645",
@@ -1178,10 +1178,10 @@
     "etf_code": "00685L",
     "etf_name": "群益臺灣加權正2",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00685L\", \"target_etf_name\": \"群益臺灣加權正2\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
   },
   {
     "etf_code": "00686R",
@@ -1301,9 +1301,9 @@
     "etf_code": "00706L",
     "etf_name": "期元大S&P日圓正2",
     "issuer": "元大投信",
-    "status": "ok",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00706L",
-    "holdings_count": 1,
+    "holdings_count": 0,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -1312,7 +1312,7 @@
       "matched_context": "(00706L)元大標普日圓ER單日正向2倍指數股票型期貨信託基金 - 元大申購買回清單 | 元大投信 YuantaETFs",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
-    "error": ""
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00707R",
@@ -2335,7 +2335,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00939",
       "target_etf_name": "統一台灣高息動能",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/09 00939 統一台灣高息動能 20.82 -0.15 -0.72%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/10 00939 統一台灣高息動能 20.96 0.14 0.67%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -2790,7 +2790,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00981A",
       "target_etf_name": "主動統一台股增長",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/09 00981A 主動統一台股增長 21.16 -0.32 -1.49% 12/09 00403A 主動統一升級50 7.85 -0.08 -1.01%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/10 00981A 主動統一台股增長 21.54 0.38 1.80% 12/10 00403A 主動統一升級50 7.97 0.12 1.53%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -3072,7 +3072,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00988A",
       "target_etf_name": "主動統一全球創新",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/09 00988A 主動統一全球創新 12.75 -0.14 -1.09% 12/09 00411A 主動統一前沿科技 8.98 -0.09 -0.99% 12/09 00987D 主動統一美債量化 10.0530 0.0537 0.54%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/10 00988A 主動統一全球創新 12.53 -0.22 -1.73% 12/10 00411A 主動統一前沿科技 8.80 -0.18 -2.00% 12/10 00987D 主動統一美債量化 10.1026 0.0496 0.49%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
