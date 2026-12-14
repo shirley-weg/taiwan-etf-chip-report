@@ -1,7 +1,7 @@
 {
   "meta": {
-    "report_date": "2026-12-13",
-    "updated_at": "2026-12-13 10:10:22",
+    "report_date": "2026-12-14",
+    "updated_at": "2026-12-14 10:04:49",
     "timezone": "Asia/Taipei",
     "tracked_etfs": 257,
     "covered_etfs": 28,
@@ -9,7 +9,7 @@
     "universe": "TWSE listed ETFs",
     "market_bias": "PCF 已更新",
     "snapshot_mode": "production_issuer_pcf",
-    "previous_snapshot_date": "2026-12-12",
+    "previous_snapshot_date": "2026-12-13",
     "sample_mode": false
   },
   "data_quality": {
