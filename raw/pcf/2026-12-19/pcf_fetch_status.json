@@ -2161,10 +2161,18 @@
     "etf_code": "00919",
     "etf_name": "群益台灣精選高息",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "00919",
+      "target_etf_name": "群益台灣精選高息",
+      "matched_context": "登入交易 (EN) 請輸入基金名稱 熱門搜尋 00919",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00920",
