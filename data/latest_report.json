@@ -1,21 +1,21 @@
 {
   "meta": {
-    "report_date": "2026-12-22",
-    "updated_at": "2026-12-22 03:55:45",
+    "report_date": "2026-12-23",
+    "updated_at": "2026-12-23 01:41:26",
     "timezone": "Asia/Taipei",
-    "tracked_etfs": 258,
-    "covered_etfs": 28,
-    "coverage_ratio": 0.1085,
+    "tracked_etfs": 259,
+    "covered_etfs": 27,
+    "coverage_ratio": 0.1042,
     "universe": "TWSE listed ETFs",
     "market_bias": "中性",
     "snapshot_mode": "production_issuer_pcf",
-    "previous_snapshot_date": "2026-12-20",
+    "previous_snapshot_date": "2026-12-22",
     "sample_mode": false
   },
   "data_quality": {
-    "tracked_etfs": 258,
-    "covered_etfs": 28,
-    "coverage_ratio": 0.1085,
+    "tracked_etfs": 259,
+    "covered_etfs": 27,
+    "coverage_ratio": 0.1042,
     "min_required_coverage_ratio": 0.1,
     "is_ready": true
   },
@@ -30,18 +30,29 @@
       "stock_code": "3037",
       "stock_name": "欣興",
       "direction": "neutral",
-      "delta_lot": 305.6,
+      "delta_lot": 105.0,
       "delta_value_yi": 0.0,
       "etf_count": 0,
-      "weight_delta_pct": 9.6394,
+      "weight_delta_pct": 1.9923,
       "signal": "欣興 今日 ETF 籌碼變化有限，暫列觀察。",
+      "participating_etfs": []
+    },
+    {
+      "stock_code": "4749",
+      "stock_name": "新應材",
+      "direction": "neutral",
+      "delta_lot": 100.0,
+      "delta_value_yi": 0.0,
+      "etf_count": 0,
+      "weight_delta_pct": 4.0,
+      "signal": "新應材 今日 ETF 籌碼變化有限，暫列觀察。",
       "participating_etfs": []
     },
     {
       "stock_code": "1101",
       "stock_name": "股票名稱",
       "direction": "neutral",
-      "delta_lot": -0.1,
+      "delta_lot": 0.0,
       "delta_value_yi": 0.0,
       "etf_count": 0,
       "weight_delta_pct": 0.0,
@@ -52,7 +63,7 @@
       "stock_code": "1102",
       "stock_name": "股票名稱",
       "direction": "neutral",
-      "delta_lot": -0.1,
+      "delta_lot": 0.0,
       "delta_value_yi": 0.0,
       "etf_count": 0,
       "weight_delta_pct": 0.0,
@@ -74,7 +85,7 @@
       "stock_code": "1326",
       "stock_name": "股票名稱",
       "direction": "neutral",
-      "delta_lot": -0.1,
+      "delta_lot": 0.0,
       "delta_value_yi": 0.0,
       "etf_count": 0,
       "weight_delta_pct": 0.0,
@@ -85,7 +96,7 @@
       "stock_code": "1402",
       "stock_name": "股票名稱",
       "direction": "neutral",
-      "delta_lot": -0.1,
+      "delta_lot": 0.0,
       "delta_value_yi": 0.0,
       "etf_count": 0,
       "weight_delta_pct": 0.0,
@@ -93,7 +104,7 @@
       "participating_etfs": []
     },
     {
-      "stock_code": "6134",
+      "stock_code": "6133",
       "stock_name": "股票代碼",
       "direction": "neutral",
       "delta_lot": 1.3,
@@ -104,7 +115,7 @@
       "participating_etfs": []
     },
     {
-      "stock_code": "6152",
+      "stock_code": "6134",
       "stock_name": "股票代碼",
       "direction": "neutral",
       "delta_lot": -1.3,
@@ -118,21 +129,10 @@
       "stock_code": "2308",
       "stock_name": "商品名稱",
       "direction": "neutral",
-      "delta_lot": 10.5,
+      "delta_lot": 6.8,
       "delta_value_yi": 0.0,
       "etf_count": 0,
-      "weight_delta_pct": 0.2591,
-      "signal": "商品名稱 今日 ETF 籌碼變化有限，暫列觀察。",
-      "participating_etfs": []
-    },
-    {
-      "stock_code": "2317",
-      "stock_name": "商品名稱",
-      "direction": "neutral",
-      "delta_lot": 49.9,
-      "delta_value_yi": 0.0,
-      "etf_count": 0,
-      "weight_delta_pct": -0.0351,
+      "weight_delta_pct": -0.1304,
       "signal": "商品名稱 今日 ETF 籌碼變化有限，暫列觀察。",
       "participating_etfs": []
     }
@@ -147,6 +147,16 @@
       "streak_days": 1,
       "event_type": "觀察",
       "note": "欣興 今日 ETF 籌碼變化有限，暫列觀察。"
+    },
+    {
+      "stock_code": "4749",
+      "stock_name": "新應材",
+      "buy_etfs": 0,
+      "sell_etfs": 0,
+      "net_value_yi": 0.0,
+      "streak_days": 1,
+      "event_type": "觀察",
+      "note": "新應材 今日 ETF 籌碼變化有限，暫列觀察。"
     },
     {
       "stock_code": "1101",
@@ -199,6 +209,16 @@
       "note": "股票名稱 今日 ETF 籌碼變化有限，暫列觀察。"
     },
     {
+      "stock_code": "6133",
+      "stock_name": "股票代碼",
+      "buy_etfs": 0,
+      "sell_etfs": 0,
+      "net_value_yi": 0.0,
+      "streak_days": 1,
+      "event_type": "觀察",
+      "note": "股票代碼 今日 ETF 籌碼變化有限，暫列觀察。"
+    },
+    {
       "stock_code": "6134",
       "stock_name": "股票代碼",
       "buy_etfs": 0,
@@ -209,27 +229,7 @@
       "note": "股票代碼 今日 ETF 籌碼變化有限，暫列觀察。"
     },
     {
-      "stock_code": "6152",
-      "stock_name": "股票代碼",
-      "buy_etfs": 0,
-      "sell_etfs": 0,
-      "net_value_yi": 0.0,
-      "streak_days": 1,
-      "event_type": "觀察",
-      "note": "股票代碼 今日 ETF 籌碼變化有限，暫列觀察。"
-    },
-    {
       "stock_code": "2308",
-      "stock_name": "商品名稱",
-      "buy_etfs": 0,
-      "sell_etfs": 0,
-      "net_value_yi": 0.0,
-      "streak_days": 1,
-      "event_type": "觀察",
-      "note": "商品名稱 今日 ETF 籌碼變化有限，暫列觀察。"
-    },
-    {
-      "stock_code": "2317",
       "stock_name": "商品名稱",
       "buy_etfs": 0,
       "sell_etfs": 0,
@@ -433,6 +433,16 @@
     {
       "etf_code": "00983A",
       "etf_name": "主動中信ARK創新",
+      "aum_yi": 0.0,
+      "buy_value_yi": 0,
+      "sell_value_yi": 0,
+      "net_flow_yi": 0,
+      "turnover_pct": 0.0,
+      "top10_weight_pct": 0.0
+    },
+    {
+      "etf_code": "009836",
+      "etf_name": "華南永昌娛樂科技",
       "aum_yi": 0.0,
       "buy_value_yi": 0,
       "sell_value_yi": 0,
@@ -1984,9 +1994,9 @@
       "etf_code": "00680L",
       "etf_name": "元大美債20正2",
       "aum_yi": 0.0,
-      "buy_value_yi": 0.0,
-      "sell_value_yi": 0.0,
-      "net_flow_yi": 0.0,
+      "buy_value_yi": 0,
+      "sell_value_yi": 0,
+      "net_flow_yi": 0,
       "turnover_pct": 0.0,
       "top10_weight_pct": 0.0
     },
@@ -2154,9 +2164,9 @@
       "etf_code": "00660",
       "etf_name": "元大歐洲50",
       "aum_yi": 0.0,
-      "buy_value_yi": 0.0,
-      "sell_value_yi": 0.0,
-      "net_flow_yi": 0.0,
+      "buy_value_yi": 0,
+      "sell_value_yi": 0,
+      "net_flow_yi": 0,
       "turnover_pct": 0.0,
       "top10_weight_pct": 0.0
     },
@@ -2434,9 +2444,9 @@
       "etf_code": "00631L",
       "etf_name": "元大台灣50正2",
       "aum_yi": 0.0,
-      "buy_value_yi": 0.0,
-      "sell_value_yi": 0.0,
-      "net_flow_yi": 0.0,
+      "buy_value_yi": 0,
+      "sell_value_yi": 0,
+      "net_flow_yi": 0,
       "turnover_pct": 0.0,
       "top10_weight_pct": 0.0
     },
@@ -2524,9 +2534,9 @@
       "etf_code": "0057",
       "etf_name": "富邦摩台",
       "aum_yi": 0.0,
-      "buy_value_yi": 0,
-      "sell_value_yi": 0,
-      "net_flow_yi": 0,
+      "buy_value_yi": 0.0,
+      "sell_value_yi": 0.0,
+      "net_flow_yi": 0.0,
       "turnover_pct": 0.0,
       "top10_weight_pct": 0.0
     },
@@ -2825,12 +2835,12 @@
     {
       "time": "資料檢查",
       "title": "TWSE ETF Master 已成功更新",
-      "desc": "本次從 TWSE ISIN 官方資料解析並驗證 258 檔上市 ETF master。"
+      "desc": "本次從 TWSE ISIN 官方資料解析並驗證 259 檔上市 ETF master。"
     },
     {
       "time": "資料檢查",
       "title": "PCF 持股快照覆蓋率",
-      "desc": "今日已成功解析 28/258 檔 ETF PCF，覆蓋率 10.8%。"
+      "desc": "今日已成功解析 27/259 檔 ETF PCF，覆蓋率 10.4%。"
     }
   ],
   "data_sources": [
@@ -2890,13 +2900,13 @@
   ],
   "ai_report": {
     "headline": "今日全市場 ETF 籌碼中性，前十大變動淨額 0.0 億元。",
-    "summary": "本報告以 TWSE ETF master 與各投信 PCF 持股快照計算。今日 PCF 覆蓋率為 10.8%，前十大變動集中度為 0%。",
+    "summary": "本報告以 TWSE ETF master 與各投信 PCF 持股快照計算。今日 PCF 覆蓋率為 10.4%，前十大變動集中度為 0%。",
     "watchlist": [
       "3037 欣興：ETF 減碼 0.00 億，參與 ETF 0 檔",
+      "4749 新應材：ETF 減碼 0.00 億，參與 ETF 0 檔",
       "1101 股票名稱：ETF 減碼 0.00 億，參與 ETF 0 檔",
       "1102 股票名稱：ETF 減碼 0.00 億，參與 ETF 0 檔",
-      "1229 股票名稱：ETF 減碼 0.00 億，參與 ETF 0 檔",
-      "1326 股票名稱：ETF 減碼 0.00 億，參與 ETF 0 檔"
+      "1229 股票名稱：ETF 減碼 0.00 億，參與 ETF 0 檔"
     ],
     "risk": "若 PCF 覆蓋率未達 100%，請避免將報告視為完整市場結論。"
   }
