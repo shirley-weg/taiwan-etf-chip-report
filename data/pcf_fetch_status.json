@@ -103,7 +103,7 @@
     "issuer": "永豐投信",
     "status": "ok",
     "pcf_url": "https://sitc.sinopac.com/SinopacEtfs/Etfs/Pcf",
-    "holdings_count": 16,
+    "holdings_count": 17,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -302,10 +302,18 @@
     "etf_code": "0055",
     "etf_name": "元大MSCI金融",
     "issuer": "元大投信",
-    "status": "error",
+    "status": "ok",
     "pcf_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
-    "holdings_count": 0,
-    "error": "500 Server Error: NuxtServerError for url: https://www.yuantaetfs.com/tradeInfo/pcf/0055"
+    "holdings_count": 5,
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "0055",
+      "target_etf_name": "元大MSCI金融",
+      "matched_context": "(0055)元大台灣ETF傘型證券投資信託基金之金融證券投資信託基金 - 元大申購買回清單 | 元大投信 YuantaETFs",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": ""
   },
   {
     "etf_code": "0056",
@@ -381,7 +389,7 @@
     "issuer": "永豐投信",
     "status": "ok",
     "pcf_url": "https://sitc.sinopac.com/SinopacEtfs/Etfs/Pcf",
-    "holdings_count": 16,
+    "holdings_count": 17,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -570,7 +578,7 @@
     "issuer": "元大投信",
     "status": "ok",
     "pcf_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00637L",
-    "holdings_count": 2,
+    "holdings_count": 1,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -1717,18 +1725,10 @@
     "etf_code": "00851",
     "etf_name": "台新全球AI",
     "issuer": "台新投信",
-    "status": "parsed_zero_holdings",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00851",
-      "target_etf_name": "台新全球AI",
-      "matched_context": "(00851) 台新全球AI",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00851\", \"target_etf_name\": \"台新全球AI\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
   },
   {
     "etf_code": "00852L",
@@ -1963,7 +1963,7 @@
     "issuer": "永豐投信",
     "status": "ok",
     "pcf_url": "https://sitc.sinopac.com/SinopacEtfs/Etfs/Pcf",
-    "holdings_count": 16,
+    "holdings_count": 17,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -2032,7 +2032,7 @@
     "issuer": "永豐投信",
     "status": "ok",
     "pcf_url": "https://sitc.sinopac.com/SinopacEtfs/Etfs/Pcf",
-    "holdings_count": 16,
+    "holdings_count": 17,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -2260,7 +2260,7 @@
     "issuer": "永豐投信",
     "status": "ok",
     "pcf_url": "https://sitc.sinopac.com/SinopacEtfs/Etfs/Pcf",
-    "holdings_count": 16,
+    "holdings_count": 17,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -2344,7 +2344,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00939",
       "target_etf_name": "統一台灣高息動能",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/28 00939 統一台灣高息動能 20.26 -0.18 -0.88%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/29 00939 統一台灣高息動能 20.62 0.36 1.78%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -2783,7 +2783,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00981A",
       "target_etf_name": "主動統一台股增長",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/28 00981A 主動統一台股增長 19.44 -0.05 -0.26% 12/28 00403A 主動統一升級50 7.33 -0.03 -0.41%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/29 00981A 主動統一台股增長 20.37 0.93 4.78% 12/29 00403A 主動統一升級50 7.62 0.29 3.96%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -3074,7 +3074,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00988A",
       "target_etf_name": "主動統一全球創新",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/24 00988A 主動統一全球創新 13.53 0.16 1.20% 12/24 00411A 主動統一前沿科技 9.84 0.10 1.03% 12/24 00987D 主動統一美債量化 9.8465 -0.0320 -0.32%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/28 00988A 主動統一全球創新 13.41 -0.12 -0.89% 12/28 00411A 主動統一前沿科技 9.76 -0.08 -0.81% 12/28 00987D 主動統一美債量化 9.8377 -0.0088 -0.09%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
