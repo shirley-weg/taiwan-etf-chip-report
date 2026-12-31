@@ -48,18 +48,10 @@
     "etf_code": "00405A",
     "etf_name": "主動富邦台灣龍耀",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00405A",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00405A",
-      "target_etf_name": "主動富邦台灣龍耀",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00405A 主動富邦台灣龍耀(本基金之配息來源可能為收益平準金)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00406A",
@@ -268,18 +260,10 @@
     "etf_code": "0052",
     "etf_name": "富邦科技",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=0052",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "0052",
-      "target_etf_name": "富邦科技",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 0052 富邦科技(本基金之配息來源可能為收益平準金)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "0053",
@@ -302,9 +286,9 @@
     "etf_code": "0055",
     "etf_name": "元大MSCI金融",
     "issuer": "元大投信",
-    "status": "parsed_zero_holdings",
+    "status": "ok",
     "pcf_url": "https://www.yuantaetfs.com/tradeInfo/pcf/0055",
-    "holdings_count": 0,
+    "holdings_count": 5,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -313,7 +297,7 @@
       "matched_context": "(0055)元大台灣ETF傘型證券投資信託基金之金融證券投資信託基金 - 元大申購買回清單 | 元大投信 YuantaETFs",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": ""
   },
   {
     "etf_code": "0056",
@@ -336,18 +320,10 @@
     "etf_code": "0057",
     "etf_name": "富邦摩台",
     "issuer": "富邦投信",
-    "status": "ok",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=0057",
-    "holdings_count": 72,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "0057",
-      "target_etf_name": "富邦摩台",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 0057 富邦摩台",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": ""
+    "holdings_count": 0,
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "0061",
@@ -404,18 +380,10 @@
     "etf_code": "006205",
     "etf_name": "富邦上証",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=006205",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "006205",
-      "target_etf_name": "富邦上証",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 006205 富邦上証",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "006206",
@@ -447,27 +415,19 @@
     "etf_code": "006208",
     "etf_name": "富邦台50",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=006208",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "006208",
-      "target_etf_name": "富邦台50",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 006208 富邦台50(本基金之配息來源可能為收益平準金)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00625K",
     "etf_name": "富邦上証+R",
     "issuer": "富邦投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00625K",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00625K\", \"target_etf_name\": \"富邦上証+R\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 富邦投信ETF投資網\", \"申購買回清單\", \"選擇其他 ETF\", \"初級市場可否申購\", \"基金資產\", \"國內 ETF 海外 ETF 槓 / 反 ETF 固定收益型 ETF 主動式 ETF\"]}"
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00631L",
@@ -507,35 +467,19 @@
     "etf_code": "00633L",
     "etf_name": "富邦上証正2",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00633L",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00633L",
-      "target_etf_name": "富邦上証正2",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00633L 富邦上証正2",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00634R",
     "etf_name": "富邦上証反1",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00634R",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00634R",
-      "target_etf_name": "富邦上証反1",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00634R 富邦上証反1",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00635U",
@@ -610,52 +554,28 @@
     "etf_code": "00639",
     "etf_name": "富邦深100",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00639",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00639",
-      "target_etf_name": "富邦深100",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00639 富邦深100",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00640L",
     "etf_name": "富邦日本正2",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00640L",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00640L",
-      "target_etf_name": "富邦日本正2",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00640L 富邦日本正2(本基金採匯率避險)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00641R",
     "etf_name": "富邦日本反1",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00641R",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00641R",
-      "target_etf_name": "富邦日本反1",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00641R 富邦日本反1(本基金採匯率避險)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00642U",
@@ -678,10 +598,10 @@
     "etf_code": "00643",
     "etf_name": "群益深証中小",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00643\", \"target_etf_name\": \"群益深証中小\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
   },
   {
     "etf_code": "00643K",
@@ -696,18 +616,10 @@
     "etf_code": "00645",
     "etf_name": "富邦日本",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00645",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00645",
-      "target_etf_name": "富邦日本",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00645 富邦日本(本基金採匯率避險)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00646",
@@ -782,52 +694,28 @@
     "etf_code": "00652",
     "etf_name": "富邦印度",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00652",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00652",
-      "target_etf_name": "富邦印度",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00652 富邦印度",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00653L",
     "etf_name": "富邦印度正2",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00653L",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00653L",
-      "target_etf_name": "富邦印度正2",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00653L 富邦印度正2",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00654R",
     "etf_name": "富邦印度反1",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00654R",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00654R",
-      "target_etf_name": "富邦印度反1",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00654R 富邦印度反1",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00655L",
@@ -903,18 +791,10 @@
     "etf_code": "00662",
     "etf_name": "富邦NASDAQ",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00662",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00662",
-      "target_etf_name": "富邦NASDAQ",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00662 富邦NASDAQ",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00663L",
@@ -938,35 +818,19 @@
     "etf_code": "00665L",
     "etf_name": "富邦恒生國企正2",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00665L",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00665L",
-      "target_etf_name": "富邦恒生國企正2",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00665L 富邦恒生國企正2",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00666R",
     "etf_name": "富邦恒生國企反1",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00666R",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00666R",
-      "target_etf_name": "富邦恒生國企反1",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00666R 富邦恒生國企反1",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00668",
@@ -999,35 +863,19 @@
     "etf_code": "00670L",
     "etf_name": "富邦NASDAQ正2",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00670L",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00670L",
-      "target_etf_name": "富邦NASDAQ正2",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00670L 富邦NASDAQ正2(本基金採匯率避險)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00671R",
     "etf_name": "富邦NASDAQ反1",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00671R",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00671R",
-      "target_etf_name": "富邦NASDAQ反1",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00671R 富邦NASDAQ反1(本基金採匯率避險)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00673R",
@@ -1067,35 +915,19 @@
     "etf_code": "00675L",
     "etf_name": "富邦臺灣加權正2",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00675L",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00675L",
-      "target_etf_name": "富邦臺灣加權正2",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00675L 富邦臺灣加權正2",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00676R",
     "etf_name": "富邦臺灣加權反1",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00676R",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00676R",
-      "target_etf_name": "富邦臺灣加權反1",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00676R 富邦臺灣加權反1",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00678",
@@ -1240,18 +1072,10 @@
     "etf_code": "00692",
     "etf_name": "富邦公司治理",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00692",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00692",
-      "target_etf_name": "富邦公司治理",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00692 富邦公司治理",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00693U",
@@ -1266,18 +1090,10 @@
     "etf_code": "00700",
     "etf_name": "富邦恒生國企",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00700",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00700",
-      "target_etf_name": "富邦恒生國企",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00700 富邦恒生國企",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00701",
@@ -1369,18 +1185,10 @@
     "etf_code": "00709",
     "etf_name": "富邦歐洲",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00709",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00709",
-      "target_etf_name": "富邦歐洲",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00709 富邦歐洲",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00710B",
@@ -1430,10 +1238,10 @@
     "etf_code": "00714",
     "etf_name": "群益道瓊美國地產",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00714\", \"target_etf_name\": \"群益道瓊美國地產\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
   },
   {
     "etf_code": "00715L",
@@ -1448,18 +1256,10 @@
     "etf_code": "00717",
     "etf_name": "富邦美國特別股",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00717",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00717",
-      "target_etf_name": "富邦美國特別股",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00717 富邦美國特別股",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00728",
@@ -1474,18 +1274,10 @@
     "etf_code": "00730",
     "etf_name": "富邦臺灣優質高息",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00730",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00730",
-      "target_etf_name": "富邦臺灣優質高息",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00730 富邦臺灣優質高息(本基金之配息來源可能為收益平準金且基金並無保證收益及配息)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00731",
@@ -1500,18 +1292,10 @@
     "etf_code": "00733",
     "etf_name": "富邦臺灣中小",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00733",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00733",
-      "target_etf_name": "富邦臺灣中小",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00733 富邦臺灣中小",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00735",
@@ -1578,19 +1362,19 @@
     "etf_code": "00752",
     "etf_name": "中信中國50",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00752\", \"target_etf_name\": \"中信中國50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cb7b850>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00753L",
     "etf_name": "中信中國50正2",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00753L\", \"target_etf_name\": \"中信中國50正2\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cb7a850>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00757",
@@ -1648,9 +1432,9 @@
     "etf_code": "00771",
     "etf_name": "元大US高息特別股",
     "issuer": "元大投信",
-    "status": "parsed_zero_holdings",
+    "status": "ok",
     "pcf_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00771",
-    "holdings_count": 0,
+    "holdings_count": 1,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -1659,7 +1443,7 @@
       "matched_context": "(00771)元大標普美國高息特別股ETF證券投資信託基金 - 元大申購買回清單 | 元大投信 YuantaETFs",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": ""
   },
   {
     "etf_code": "00775B",
@@ -1682,18 +1466,10 @@
     "etf_code": "00783",
     "etf_name": "富邦中証500",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00783",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00783",
-      "target_etf_name": "富邦中証500",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00783 富邦中証500",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00830",
@@ -1725,10 +1501,18 @@
     "etf_code": "00851",
     "etf_name": "台新全球AI",
     "issuer": "台新投信",
-    "status": "pcf_code_mismatch",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00851\", \"target_etf_name\": \"台新全球AI\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "00851",
+      "target_etf_name": "台新全球AI",
+      "matched_context": "(00851) 台新全球AI",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00852L",
@@ -1780,7 +1564,7 @@
     "issuer": "元大投信",
     "status": "ok",
     "pcf_url": "https://www.yuantaetfs.com/tradeInfo/pcf/00876",
-    "holdings_count": 2,
+    "holdings_count": 3,
     "identity_check": {
       "ok": true,
       "method": "visible_context_match",
@@ -1813,53 +1597,37 @@
     "etf_code": "00882",
     "etf_name": "中信中國高股息",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00882\", \"target_etf_name\": \"中信中國高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6094558690>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00885",
     "etf_name": "富邦越南",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00885",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00885",
-      "target_etf_name": "富邦越南",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00885 富邦越南",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00891",
     "etf_name": "中信關鍵半導體",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00891\", \"target_etf_name\": \"中信關鍵半導體\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60963e1a10>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00892",
     "etf_name": "富邦台灣半導體",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00892",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00892",
-      "target_etf_name": "富邦台灣半導體",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00892 富邦台灣半導體",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00893",
@@ -1874,53 +1642,37 @@
     "etf_code": "00894",
     "etf_name": "中信小資高價30",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00894\", \"target_etf_name\": \"中信小資高價30\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60964cc210>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00895",
     "etf_name": "富邦未來車",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00895",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00895",
-      "target_etf_name": "富邦未來車",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00895 富邦未來車",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00896",
     "etf_name": "中信綠能及電動車",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00896\", \"target_etf_name\": \"中信綠能及電動車\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f609632eb90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00897",
     "etf_name": "富邦基因免疫生技",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00897",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00897",
-      "target_etf_name": "富邦基因免疫生技",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00897 富邦基因免疫生技",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00898",
@@ -1944,18 +1696,10 @@
     "etf_code": "00900",
     "etf_name": "富邦特選高股息30",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00900",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00900",
-      "target_etf_name": "富邦特選高股息30",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00900 富邦特選高股息30(本基金之配息來源可能為收益平準金且基金並無保證收益及配息)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00901",
@@ -1978,27 +1722,19 @@
     "etf_code": "00902",
     "etf_name": "中信電池及儲能",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00902\", \"target_etf_name\": \"中信電池及儲能\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60963d0b50>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00903",
     "etf_name": "富邦元宇宙",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00903",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00903",
-      "target_etf_name": "富邦元宇宙",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00903 富邦元宇宙",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00904",
@@ -2047,18 +1783,10 @@
     "etf_code": "00908",
     "etf_name": "富邦入息REITs+",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00908",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00908",
-      "target_etf_name": "富邦入息REITs+",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00908 富邦入息REITs+(本基金並無保證收益及配息)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00909",
@@ -2091,10 +1819,10 @@
     "etf_code": "00912",
     "etf_name": "中信臺灣智慧50",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00912\", \"target_etf_name\": \"中信臺灣智慧50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6095e6e150>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00913",
@@ -2135,10 +1863,10 @@
     "etf_code": "00917",
     "etf_name": "中信特選金融",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00917\", \"target_etf_name\": \"中信特選金融\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cbb3f90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00918",
@@ -2153,27 +1881,27 @@
     "etf_code": "00919",
     "etf_name": "群益台灣精選高息",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "00919",
+      "target_etf_name": "群益台灣精選高息",
+      "matched_context": "登入交易 (EN) 請輸入基金名稱 熱門搜尋 00919",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00920",
     "etf_name": "富邦ESG綠色電力",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00920",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00920",
-      "target_etf_name": "富邦ESG綠色電力",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00920 富邦ESG綠色電力",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00921",
@@ -2197,10 +1925,10 @@
     "etf_code": "00923",
     "etf_name": "群益台ESG低碳50",
     "issuer": "群益投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00923\", \"target_etf_name\": \"群益台ESG低碳50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
+    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
   },
   {
     "etf_code": "00924",
@@ -2276,10 +2004,10 @@
     "etf_code": "00934",
     "etf_name": "中信成長高股息",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00934\", \"target_etf_name\": \"中信成長高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f609666c290>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00935",
@@ -2336,7 +2064,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00939",
       "target_etf_name": "統一台灣高息動能",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/30 00939 統一台灣高息動能 20.79 0.17 0.82%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/31 00939 統一台灣高息動能 20.71 -0.08 -0.38%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -2362,10 +2090,10 @@
     "etf_code": "00941",
     "etf_name": "中信上游半導體",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00941\", \"target_etf_name\": \"中信上游半導體\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6096372f90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00943",
@@ -2476,19 +2204,19 @@
     "etf_code": "00954",
     "etf_name": "中信日本半導體",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00954\", \"target_etf_name\": \"中信日本半導體\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6095e09b10>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00956",
     "etf_name": "中信日經高股息",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00956\", \"target_etf_name\": \"中信日經高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6095e0bfd0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00960",
@@ -2529,19 +2257,19 @@
     "etf_code": "00963",
     "etf_name": "中信全球高股息",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00963\", \"target_etf_name\": \"中信全球高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608ccac750>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00964",
     "etf_name": "中信亞太高股息",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00964\", \"target_etf_name\": \"中信亞太高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6094f6fad0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00965",
@@ -2582,36 +2310,28 @@
     "etf_code": "009800",
     "etf_name": "中信NASDAQ",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009800\", \"target_etf_name\": \"中信NASDAQ\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60967f0c90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "009801",
     "etf_name": "中信美國創新科技",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009801\", \"target_etf_name\": \"中信美國創新科技\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60967f3a90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "009802",
     "etf_name": "富邦旗艦50",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=009802",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "009802",
-      "target_etf_name": "富邦旗艦50",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 009802 富邦旗艦50(本基金之配息來源可能為收益平準金)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "009803",
@@ -2643,10 +2363,18 @@
     "etf_code": "009805",
     "etf_name": "台新美國電力基建",
     "issuer": "台新投信",
-    "status": "pcf_code_mismatch",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009805\", \"target_etf_name\": \"台新美國電力基建\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "009805",
+      "target_etf_name": "台新美國電力基建",
+      "matched_context": "(009805) 台新美國電力基建（原名：新光美國電力基建）",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "009808",
@@ -2661,18 +2389,10 @@
     "etf_code": "009809",
     "etf_name": "富邦淨零ESG50",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=009809",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "009809",
-      "target_etf_name": "富邦淨零ESG50",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 009809 富邦淨零ESG50(本基金之配息來源可能為收益平準金)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00980A",
@@ -2766,10 +2486,10 @@
     "etf_code": "009819",
     "etf_name": "中信數據及電力",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009819\", \"target_etf_name\": \"中信數據及電力\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cc43d50>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00981A",
@@ -2783,7 +2503,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00981A",
       "target_etf_name": "主動統一台股增長",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/30 00981A 主動統一台股增長 20.40 0.03 0.15% 12/30 00403A 主動統一升級50 7.64 0.02 0.26%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/31 00981A 主動統一台股增長 20.35 -0.05 -0.25% 12/31 00403A 主動統一升級50 7.60 -0.04 -0.52%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -2881,18 +2601,10 @@
     "etf_code": "00982D",
     "etf_name": "主動富邦動態入息",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00982D",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00982D",
-      "target_etf_name": "主動富邦動態入息",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00982D 主動富邦動態入息(本基金之配息來源可能為收益平準金且基金並無保證收益及配息)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00982T",
@@ -2970,27 +2682,19 @@
     "etf_code": "00983A",
     "etf_name": "主動中信ARK創新",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00983A\", \"target_etf_name\": \"主動中信ARK創新\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6096461dd0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00983D",
     "etf_name": "主動富邦複合收益",
     "issuer": "富邦投信",
-    "status": "parsed_zero_holdings",
+    "status": "error",
     "pcf_url": "https://websys.fsit.com.tw/FubonETF/Trade/Pcf.aspx?lan=TW&stkId=00983D",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00983D",
-      "target_etf_name": "主動富邦複合收益",
-      "matched_context": "En 中文 申購買回清單 選擇其他 ETF 00983D 主動富邦複合收益(本基金有一定比重得投資於非投資等級之高風險債券，且基金之配息來源可能為收益平準金且基金並無保證收益及配息)",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "etf_code": "00984A",
@@ -3049,10 +2753,18 @@
     "etf_code": "00987A",
     "etf_name": "主動台新優勢成長",
     "issuer": "台新投信",
-    "status": "pcf_code_mismatch",
+    "status": "parsed_zero_holdings",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00987A\", \"target_etf_name\": \"主動台新優勢成長\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
+    "identity_check": {
+      "ok": true,
+      "method": "visible_context_match",
+      "target_etf_code": "00987A",
+      "target_etf_name": "主動台新優勢成長",
+      "matched_context": "(00987A) 主動台新優勢成長",
+      "reason": "Page title/header/selected option visibly matches target ETF."
+    },
+    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
   },
   {
     "etf_code": "00988A",
@@ -3066,7 +2778,7 @@
       "method": "visible_context_match",
       "target_etf_code": "00988A",
       "target_etf_name": "主動統一全球創新",
-      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/29 00988A 主動統一全球創新 13.58 0.17 1.27% 12/29 00411A 主動統一前沿科技 9.83 0.07 0.72% 12/29 00987D 主動統一美債量化 9.8003 -0.0374 -0.38%",
+      "matched_context": "日期 基金名稱 淨值 漲跌 漲跌幅 12/30 00988A 主動統一全球創新 13.84 0.26 1.91% 12/30 00411A 主動統一前沿科技 9.97 0.14 1.42% 12/30 00987D 主動統一美債量化 9.7904 -0.0099 -0.10%",
       "reason": "Page title/header/selected option visibly matches target ETF."
     },
     "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
@@ -3146,10 +2858,10 @@
     "etf_code": "00995A",
     "etf_name": "主動中信台灣卓越",
     "issuer": "中國信託投信",
-    "status": "pcf_code_mismatch",
+    "status": "error",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00995A\", \"target_etf_name\": \"主動中信台灣卓越\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
+    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60965351d0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
   },
   {
     "etf_code": "00996A",
