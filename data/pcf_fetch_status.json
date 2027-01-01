@@ -87,7 +87,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00409A\", \"target_etf_name\": \"主動復華全球50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00409A\", \"target_etf_name\": \"主動復華全球50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00410A",
@@ -157,7 +157,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00418A\", \"target_etf_name\": \"主動復華台灣新星\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00418A\", \"target_etf_name\": \"主動復華台灣新星\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00419A",
@@ -409,7 +409,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"006207\", \"target_etf_name\": \"復華滬深\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"006207\", \"target_etf_name\": \"復華滬深\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "006208",
@@ -679,7 +679,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00650L\", \"target_etf_name\": \"復華香港正2\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00650L\", \"target_etf_name\": \"復華香港正2\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00651R",
@@ -688,7 +688,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00651R\", \"target_etf_name\": \"復華香港反1\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00651R\", \"target_etf_name\": \"復華香港反1\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00652",
@@ -1197,7 +1197,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00710B\", \"target_etf_name\": \"復華彭博非投等債\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00710B\", \"target_etf_name\": \"復華彭博非投等債\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00711B",
@@ -1206,7 +1206,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00711B\", \"target_etf_name\": \"復華彭博新興債\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00711B\", \"target_etf_name\": \"復華彭博新興債\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00712",
@@ -1215,7 +1215,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00712\", \"target_etf_name\": \"復華富時不動產\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00712\", \"target_etf_name\": \"復華富時不動產\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00713",
@@ -1286,7 +1286,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00731\", \"target_etf_name\": \"復華富時高息低波\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00731\", \"target_etf_name\": \"復華富時高息低波\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00733",
@@ -1362,19 +1362,19 @@
     "etf_code": "00752",
     "etf_name": "中信中國50",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cb7b850>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00752\", \"target_etf_name\": \"中信中國50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00753L",
     "etf_name": "中信中國50正2",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cb7a850>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00753L\", \"target_etf_name\": \"中信中國50正2\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00757",
@@ -1501,18 +1501,10 @@
     "etf_code": "00851",
     "etf_name": "台新全球AI",
     "issuer": "台新投信",
-    "status": "parsed_zero_holdings",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00851",
-      "target_etf_name": "台新全球AI",
-      "matched_context": "(00851) 台新全球AI",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00851\", \"target_etf_name\": \"台新全球AI\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
   },
   {
     "etf_code": "00852L",
@@ -1597,10 +1589,10 @@
     "etf_code": "00882",
     "etf_name": "中信中國高股息",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6094558690>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00882\", \"target_etf_name\": \"中信中國高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00885",
@@ -1615,10 +1607,10 @@
     "etf_code": "00891",
     "etf_name": "中信關鍵半導體",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60963e1a10>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00891\", \"target_etf_name\": \"中信關鍵半導體\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00892",
@@ -1642,10 +1634,10 @@
     "etf_code": "00894",
     "etf_name": "中信小資高價30",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60964cc210>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00894\", \"target_etf_name\": \"中信小資高價30\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00895",
@@ -1660,10 +1652,10 @@
     "etf_code": "00896",
     "etf_name": "中信綠能及電動車",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f609632eb90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00896\", \"target_etf_name\": \"中信綠能及電動車\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00897",
@@ -1722,10 +1714,10 @@
     "etf_code": "00902",
     "etf_name": "中信電池及儲能",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60963d0b50>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00902\", \"target_etf_name\": \"中信電池及儲能\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00903",
@@ -1819,10 +1811,10 @@
     "etf_code": "00912",
     "etf_name": "中信臺灣智慧50",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6095e6e150>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00912\", \"target_etf_name\": \"中信臺灣智慧50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00913",
@@ -1863,10 +1855,10 @@
     "etf_code": "00917",
     "etf_name": "中信特選金融",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cbb3f90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00917\", \"target_etf_name\": \"中信特選金融\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00918",
@@ -1925,10 +1917,10 @@
     "etf_code": "00923",
     "etf_name": "群益台ESG低碳50",
     "issuer": "群益投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.capitalfund.com.tw/etf/transaction/buyback",
     "holdings_count": 0,
-    "error": "503 Server Error: Service Unavailable for url: https://www.capitalfund.com.tw/etf/transaction/buyback"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00923\", \"target_etf_name\": \"群益台ESG低碳50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單公告｜群益投信理財網\", \"申購買回清單\", \"申購買回清單公告\", \"申購/買回控管\", \"股票\", \"期貨\"]}"
   },
   {
     "etf_code": "00924",
@@ -1937,7 +1929,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00924\", \"target_etf_name\": \"復華S&P500成長\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00924\", \"target_etf_name\": \"復華S&P500成長\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00926",
@@ -1972,7 +1964,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00929\", \"target_etf_name\": \"復華台灣科技優息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00929\", \"target_etf_name\": \"復華台灣科技優息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00930",
@@ -2004,10 +1996,10 @@
     "etf_code": "00934",
     "etf_name": "中信成長高股息",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f609666c290>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00934\", \"target_etf_name\": \"中信成長高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00935",
@@ -2090,10 +2082,10 @@
     "etf_code": "00941",
     "etf_name": "中信上游半導體",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6096372f90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00941\", \"target_etf_name\": \"中信上游半導體\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00943",
@@ -2155,7 +2147,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00949\", \"target_etf_name\": \"復華日本龍頭\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00949\", \"target_etf_name\": \"復華日本龍頭\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00951",
@@ -2204,19 +2196,19 @@
     "etf_code": "00954",
     "etf_name": "中信日本半導體",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6095e09b10>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00954\", \"target_etf_name\": \"中信日本半導體\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00956",
     "etf_name": "中信日經高股息",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6095e0bfd0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00956\", \"target_etf_name\": \"中信日經高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00960",
@@ -2240,36 +2232,28 @@
     "etf_code": "00962",
     "etf_name": "台新AI優息動能",
     "issuer": "台新投信",
-    "status": "parsed_zero_holdings",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "00962",
-      "target_etf_name": "台新AI優息動能",
-      "matched_context": "(00962) 台新AI優息動能",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00962\", \"target_etf_name\": \"台新AI優息動能\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
   },
   {
     "etf_code": "00963",
     "etf_name": "中信全球高股息",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608ccac750>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00963\", \"target_etf_name\": \"中信全球高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00964",
     "etf_name": "中信亞太高股息",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6094f6fad0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00964\", \"target_etf_name\": \"中信亞太高股息\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00965",
@@ -2310,19 +2294,19 @@
     "etf_code": "009800",
     "etf_name": "中信NASDAQ",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60967f0c90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009800\", \"target_etf_name\": \"中信NASDAQ\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "009801",
     "etf_name": "中信美國創新科技",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60967f3a90>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009801\", \"target_etf_name\": \"中信美國創新科技\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "009802",
@@ -2363,18 +2347,10 @@
     "etf_code": "009805",
     "etf_name": "台新美國電力基建",
     "issuer": "台新投信",
-    "status": "parsed_zero_holdings",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.tsit.com.tw/ETF/Home/Pcf",
     "holdings_count": 0,
-    "identity_check": {
-      "ok": true,
-      "method": "visible_context_match",
-      "target_etf_code": "009805",
-      "target_etf_name": "台新美國電力基建",
-      "matched_context": "(009805) 台新美國電力基建（原名：新光美國電力基建）",
-      "reason": "Page title/header/selected option visibly matches target ETF."
-    },
-    "error": "PCF page identity passed, but no Taiwan stock holdings were parsed."
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009805\", \"target_etf_name\": \"台新美國電力基建\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"Error\"]}"
   },
   {
     "etf_code": "009808",
@@ -2486,10 +2462,10 @@
     "etf_code": "009819",
     "etf_name": "中信數據及電力",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f608cc43d50>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"009819\", \"target_etf_name\": \"中信數據及電力\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00981A",
@@ -2682,10 +2658,10 @@
     "etf_code": "00983A",
     "etf_name": "主動中信ARK創新",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f6096461dd0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00983A\", \"target_etf_name\": \"主動中信ARK創新\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00983D",
@@ -2816,7 +2792,7 @@
     "status": "pcf_code_mismatch",
     "pcf_url": "https://www.fhtrust.com.tw/ETF/trade_list",
     "holdings_count": 0,
-    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00991A\", \"target_etf_name\": \"主動復華未來50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"現金申購買回清單公告\", \"股票\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\"]}"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00991A\", \"target_etf_name\": \"主動復華未來50\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"申購買回清單 | 初級市場申贖資訊 | 復華投信\", \"初級市場申贖資訊\", \"查無資料，請修改查詢區間\", \"申購買回清單\", \"很抱歉，您目前使用的瀏覽器無法支援瀏覽。\", \"相關說明\"]}"
   },
   {
     "etf_code": "00991B",
@@ -2858,10 +2834,10 @@
     "etf_code": "00995A",
     "etf_name": "主動中信台灣卓越",
     "issuer": "中國信託投信",
-    "status": "error",
+    "status": "pcf_code_mismatch",
     "pcf_url": "https://www.ctbcinvestments.com/Etf/Buyback",
     "holdings_count": 0,
-    "error": "HTTPSConnectionPool(host='www.ctbcinvestments.com', port=443): Max retries exceeded with url: /Etf/Buyback (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ctbcinvestments.com', port=443) at 0x7f60965351d0>, 'Connection to www.ctbcinvestments.com timed out. (connect timeout=30)'))"
+    "error": "{\"ok\": false, \"method\": \"identity_not_confirmed\", \"target_etf_code\": \"00995A\", \"target_etf_name\": \"主動中信台灣卓越\", \"matched_context\": \"\", \"reason\": \"PCF page does not visibly confirm the target ETF code/name in title, header, selected option, or direct ETF-specific URL context. Not saving this snapshot to avoid default-ETF misclassification.\", \"sample_contexts\": [\"中國信託投信\"]}"
   },
   {
     "etf_code": "00996A",
